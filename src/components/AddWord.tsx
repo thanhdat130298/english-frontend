@@ -26,12 +26,12 @@ const AddWord: React.FC<AddWordProps> = ({
                         value={wordInput}
                         onChange={(e) => setWordInput(e.target.value)}
                         placeholder="Nhập từ tiếng Anh..."
-                        className="flex-1 p-3 border border-secondary rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg shadow-sm"
+                        className="flex-1 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-lg shadow-sm text-dark"
                     />
                     <button
                         onClick={onTranslate}
                         disabled={isLoadingTranslation || !wordInput?.trim()}
-                        className="w-full sm:w-auto px-6 py-3 bg-accent text-white rounded-lg font-semibold text-lg hover:bg-secondary transition-colors duration-300 shadow-md transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
+                        className="w-full sm:w-auto px-6 py-3 bg-primary text-white rounded-lg font-semibold text-lg hover:bg-secondary transition-colors duration-300 shadow-md transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
                     >
                         {isLoadingTranslation ? (
                             <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
@@ -44,7 +44,7 @@ const AddWord: React.FC<AddWordProps> = ({
                 </div>
 
                 {translationResult?.definition && (
-                    <div className="p-4 bg-white border border-secondary rounded-lg shadow-md space-y-3">
+                    <div className="p-4 bg-white border border-gray-200 rounded-lg shadow-md space-y-3">
                         <div>
                             <h3 className="font-semibold text-dark mb-1">Định nghĩa:</h3>
                             <p className="text-dark opacity-80">{translationResult.definition}</p>
@@ -55,7 +55,7 @@ const AddWord: React.FC<AddWordProps> = ({
                         </div>
                         <button
                             onClick={onSave}
-                            className="w-full px-4 py-2 bg-primary text-dark rounded-lg font-semibold text-lg hover:bg-secondary hover:text-white transition-colors duration-300 shadow-md transform hover:scale-105 flex items-center justify-center space-x-2"
+                            className="w-full px-4 py-2 bg-primary text-white rounded-lg font-semibold text-lg hover:bg-secondary transition-colors duration-300 shadow-md transform hover:scale-105 flex items-center justify-center space-x-2"
                         >
                             <SaveOutlined style={{ fontSize: '18px' }} />
                             <span>Lưu từ</span>

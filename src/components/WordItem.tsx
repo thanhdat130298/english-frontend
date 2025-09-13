@@ -25,7 +25,7 @@ const WordItem: React.FC<WordItemProps> = ({
     wordLLMLoading
 }) => {
     return (
-        <li className="p-4 bg-white border border-secondary rounded-lg shadow-md flex flex-col hover:bg-gray-50 transition-colors duration-200">
+        <li className="p-4 bg-white border border-gray-200 rounded-lg shadow-md flex flex-col hover:bg-gray-50 transition-colors duration-200">
             <div className="flex-grow">
                 <p className="text-xl font-bold text-dark">{item.word}</p>
                 <p className="text-base text-dark opacity-80 mt-1"><span className="font-semibold">Def:</span> {item.definition}</p>
@@ -39,7 +39,7 @@ const WordItem: React.FC<WordItemProps> = ({
                             <button
                                 onClick={() => onGenerateSentence(item.word)}
                                 disabled={wordLLMLoading?.[item.word]}
-                                className="px-3 py-1 bg-accent text-white rounded-lg text-sm flex items-center space-x-1 hover:bg-secondary transition-colors duration-200 shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                                className="px-3 py-1 bg-primary text-white rounded-lg text-sm flex items-center space-x-1 hover:bg-secondary transition-colors duration-200 shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
                             >
                                 <MessageOutlined style={{ fontSize: '14px' }} />
                                 <span>{wordLLMLoading?.[item.word] ? 'Đang tạo...' : 'Tạo câu'}</span>
@@ -49,7 +49,7 @@ const WordItem: React.FC<WordItemProps> = ({
                             <button
                                 onClick={() => onGetSynonymsAntonyms(item.word)}
                                 disabled={wordLLMLoading?.[item.word]}
-                                className="px-3 py-1 bg-primary text-dark rounded-lg text-sm flex items-center space-x-1 hover:bg-secondary hover:text-white transition-colors duration-200 shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                                className="px-3 py-1 bg-accent text-dark rounded-lg text-sm flex items-center space-x-1 hover:bg-secondary hover:text-white transition-colors duration-200 shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
                             >
                                 <BookOutlined style={{ fontSize: '14px' }} />
                                 <span>{wordLLMLoading?.[item.word] ? 'Đang tải...' : 'Từ đồng nghĩa'}</span>

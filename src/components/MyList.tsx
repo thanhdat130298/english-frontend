@@ -75,14 +75,14 @@ const MyList: React.FC<MyListProps> = ({
                         value={filter}
                         onChange={(e) => setFilter(e.target.value)}
                         placeholder="Tìm kiếm từ vựng..."
-                        className="w-full pl-10 pr-4 py-3 border border-secondary rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg shadow-sm"
+                        className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-lg shadow-sm text-dark"
                     />
                 </div>
                 <div className="relative">
                     <select
                         value={sort}
                         onChange={(e) => setSort(e.target.value as 'newest' | 'oldest' | 'alphaAsc' | 'alphaDesc')}
-                        className="w-full sm:w-auto p-3 pr-10 border border-secondary rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg shadow-sm appearance-none bg-white"
+                        className="w-full sm:w-auto p-3 pr-10 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-lg shadow-sm appearance-none bg-white text-dark"
                     >
                         <option value="newest">Mới nhất</option>
                         <option value="oldest">Cũ nhất</option>

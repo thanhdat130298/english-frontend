@@ -20,7 +20,7 @@ const ViewFriendWords: React.FC<ViewFriendWordsProps> = ({
             <div className="flex items-center space-x-4">
                 <button
                     onClick={onBack}
-                    className="p-2 bg-accent text-white rounded-lg hover:bg-secondary transition-colors duration-200 shadow-sm"
+                    className="p-2 bg-primary text-white rounded-lg hover:bg-secondary transition-colors duration-200 shadow-sm"
                 >
                     <ArrowLeftOutlined style={{ fontSize: '18px' }} />
                 </button>

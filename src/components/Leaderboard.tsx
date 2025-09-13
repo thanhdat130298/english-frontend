@@ -33,8 +33,8 @@ const Leaderboard: React.FC<LeaderboardProps> = ({
                             onClick={() => setType(key as 'topUsers' | 'mostAddedWords' | 'mostLikedWords')}
                             className={`px-4 py-2 rounded-lg font-medium transition-colors duration-200 ${
                                 type === key 
-                                    ? 'bg-primary text-dark shadow-md' 
-                                    : 'bg-white text-dark border border-secondary hover:bg-secondary hover:text-white'
+                                    ? 'bg-primary text-white shadow-md' 
+                                    : 'bg-white text-dark border border-gray-300 hover:bg-secondary hover:text-white'
                             }`}
                         >
                             {label}
@@ -54,25 +54,25 @@ const Leaderboard: React.FC<LeaderboardProps> = ({
                         if (type === 'topUsers' && 'username' in item && 'wordCount' in item) {
                             const userItem = item as LeaderboardUser;
                             return (
-                                <li key={userItem.username} className="p-4 bg-white border border-secondary rounded-lg shadow-md flex justify-between items-center text-lg hover:bg-gray-50 transition-colors duration-200">
+                                <li key={userItem.username} className="p-4 bg-white border border-gray-200 rounded-lg shadow-md flex justify-between items-center text-lg hover:bg-gray-50 transition-colors duration-200">
                                     <span className="font-semibold">{index + 1}. {userItem.username}</span>
-                                    <span className="font-bold text-accent">{userItem.wordCount} từ</span>
+                                    <span className="font-bold text-primary">{userItem.wordCount} từ</span>
                                 </li>
                             );
                         } else if (type === 'mostAddedWords' && 'word' in item && 'addedCount' in item) {
                             const wordItem = item as LeaderboardWord;
                             return (
-                                <li key={wordItem.word} className="p-4 bg-white border border-secondary rounded-lg shadow-md flex justify-between items-center text-lg hover:bg-gray-50 transition-colors duration-200">
+                                <li key={wordItem.word} className="p-4 bg-white border border-gray-200 rounded-lg shadow-md flex justify-between items-center text-lg hover:bg-gray-50 transition-colors duration-200">
                                     <span className="font-semibold">{index + 1}. {wordItem.word}</span>
-                                    <span className="font-bold text-accent">{wordItem.addedCount} additions</span>
+                                    <span className="font-bold text-primary">{wordItem.addedCount} additions</span>
                                 </li>
                             );
                         } else if (type === 'mostLikedWords' && 'word' in item && 'upvotes' in item) {
                             const wordItem = item as LeaderboardWord;
                             return (
-                                <li key={wordItem.word} className="p-4 bg-white border border-secondary rounded-lg shadow-md flex justify-between items-center text-lg hover:bg-gray-50 transition-colors duration-200">
+                                <li key={wordItem.word} className="p-4 bg-white border border-gray-200 rounded-lg shadow-md flex justify-between items-center text-lg hover:bg-gray-50 transition-colors duration-200">
                                     <span className="font-semibold">{index + 1}. {wordItem.word}</span>
-                                    <span className="font-bold text-accent flex items-center space-x-1">
+                                    <span className="font-bold text-primary flex items-center space-x-1">
                                         <HeartOutlined style={{ fontSize: '18px' }} />
                                         <span>{wordItem.upvotes}</span>
                                     </span>

@@ -33,12 +33,12 @@ const Suggestions: React.FC<SuggestionsProps> = ({
                     value={topic}
                     onChange={(e) => setTopic(e.target.value)}
                     placeholder="Ví dụ: Technology, Food, Travel..."
-                    className="flex-1 max-w-md p-3 border border-secondary rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg shadow-sm"
+                    className="flex-1 max-w-md p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-lg shadow-sm text-dark"
                 />
                 <button
                     onClick={onGetSuggestions}
                     disabled={isLoading}
-                    className="w-full sm:w-auto px-6 py-3 bg-accent text-white rounded-lg font-semibold text-lg hover:bg-secondary transition-colors duration-300 shadow-md transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
+                    className="w-full sm:w-auto px-6 py-3 bg-primary text-white rounded-lg font-semibold text-lg hover:bg-secondary transition-colors duration-300 shadow-md transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
                 >
                     {isLoading ? (
                         <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
@@ -55,7 +55,7 @@ const Suggestions: React.FC<SuggestionsProps> = ({
                     <h3 className="text-xl font-semibold text-dark">Gợi ý cho chủ đề {topic}</h3>
                     <ul className="space-y-3">
                         {suggestedWords.map((word) => (
-                            <li key={word.word} className="p-4 bg-white border border-secondary rounded-lg shadow-md flex justify-between items-center hover:bg-gray-50 transition-colors duration-200">
+                            <li key={word.word} className="p-4 bg-white border border-gray-200 rounded-lg shadow-md flex justify-between items-center hover:bg-gray-50 transition-colors duration-200">
                                 <div className="flex-grow">
                                     <p className="text-lg font-semibold text-dark">{word.word}</p>
                                     <p className="text-base text-dark opacity-80">{word.definition}</p>
@@ -63,7 +63,7 @@ const Suggestions: React.FC<SuggestionsProps> = ({
                                 <div className="flex items-center space-x-2 ml-4">
                                     <button
                                         onClick={() => onWordRating(word.word, 'like')}
-                                        className="p-2 text-accent hover:text-primary transition-colors duration-200"
+                                        className="p-2 text-primary hover:text-secondary transition-colors duration-200"
                                         title="Thích từ này"
                                     >
                                         <HeartOutlined style={{ fontSize: '18px' }} />

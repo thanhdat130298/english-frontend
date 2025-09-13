@@ -62,7 +62,7 @@ const Navigation: React.FC<NavigationProps> = ({ myWordsCount }) => {
                     <Link 
                         href={item.href} 
                         key={item.key}
-                        className="w-full flex items-center justify-center space-x-2 px-4 py-3 rounded-lg font-medium text-lg text-center transition-all duration-300 transform hover:scale-105 shadow-md bg-white bg-opacity-10 hover:bg-opacity-20 text-white"
+                        className="w-full flex items-center justify-center space-x-2 px-4 py-3 rounded-lg font-medium text-lg text-center transition-all duration-300 transform hover:scale-105 shadow-md bg-white bg-opacity-20 hover:bg-opacity-30 text-white font-semibold"
                     >
                         {item.icon}
                         <span>{item.label}</span>
@@ -70,7 +70,7 @@ const Navigation: React.FC<NavigationProps> = ({ myWordsCount }) => {
                 ))}
                 <button
                   onClick={toggleTheme}
-                  className="w-full flex items-center justify-center space-x-2 px-4 py-3 rounded-lg font-medium text-lg text-center transition-all duration-300 transform hover:scale-105 shadow-md mt-4 bg-primary text-dark"
+                  className="w-full flex items-center justify-center space-x-2 px-4 py-3 rounded-lg font-medium text-lg text-center transition-all duration-300 transform hover:scale-105 shadow-md mt-4 bg-primary text-white"
                 >
                   <BulbFilled style={{ fontSize: 20 }} />
                   <span>{theme === 'dark' ? 'Chế độ Sáng' : 'Chế độ Tối'}</span>

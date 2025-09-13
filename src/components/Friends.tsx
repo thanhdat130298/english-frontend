@@ -24,12 +24,12 @@ const Friends: React.FC<FriendsProps> = ({
                         value={friendInputId}
                         onChange={(e) => setFriendInputId(e.target.value)}
                         placeholder="Nhập ID người dùng..."
-                        className="flex-1 p-3 border border-secondary rounded-lg focus:outline-none focus:ring-2 focus:ring-accent text-lg shadow-sm"
+                        className="flex-1 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-lg shadow-sm text-dark"
                     />
                     <button
                         onClick={onAddFriend}
                         disabled={!friendInputId?.trim()}
-                        className="w-full sm:w-auto px-6 py-3 bg-accent text-white rounded-lg font-semibold text-lg hover:bg-secondary transition-colors duration-300 shadow-md transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
+                        className="w-full sm:w-auto px-6 py-3 bg-primary text-white rounded-lg font-semibold text-lg hover:bg-secondary transition-colors duration-300 shadow-md transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
                     >
                         <UserAddOutlined style={{ fontSize: '20px' }} />
                         <span>Thêm bạn</span>
@@ -41,14 +41,14 @@ const Friends: React.FC<FriendsProps> = ({
                         <h3 className="text-xl font-semibold text-dark">Danh sách bạn bè ({friendsList.length})</h3>
                         <ul className="space-y-3">
                             {friendsList.map((friend) => (
-                                <li key={friend.id} className="p-4 bg-white border border-secondary rounded-lg shadow-md flex justify-between items-center hover:bg-gray-50 transition-colors duration-200">
+                                <li key={friend.id} className="p-4 bg-white border border-gray-200 rounded-lg shadow-md flex justify-between items-center hover:bg-gray-50 transition-colors duration-200">
                                     <div className="flex items-center space-x-3">
                                         <TeamOutlined style={{ fontSize: '20px', color: 'var(--color-accent)' }} />
                                         <span className="font-semibold text-dark">{friend.friendName}</span>
                                     </div>
                                     <button
                                         onClick={() => onViewFriendWords(friend.friendId, friend.friendName)}
-                                        className="px-4 py-2 bg-primary text-dark rounded-lg font-medium hover:bg-secondary hover:text-white transition-colors duration-200 shadow-sm"
+                                        className="px-4 py-2 bg-accent text-dark rounded-lg font-medium hover:bg-secondary hover:text-white transition-colors duration-200 shadow-sm"
                                     >
                                         Xem từ vựng
                                     </button>

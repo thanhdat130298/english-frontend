@@ -1,93 +1,15 @@
-// Color Variables
+// Color Variables - Simple and Direct
 $colors: (
-  // Primary brand colors - New color palette
-  primary: #80EE98,      // Light green - highest priority
-  secondary: #46DFB1,    // Teal green - second priority
-  accent: #09D1C7,       // Cyan - third priority
-  info: #15919B,         // Dark teal - fourth priority
-  dark: #0C6478,         // Darkest blue - fifth priority
-  text: #213A58,         // Dark blue for text
+  // Primary brand colors - Vibrant color palette
+  primary: #F04770,      // Pink - vibrant primary color
+  secondary: #F78C6A,    // Orange - warm secondary color
+  accent: #FFD167,       // Yellow - bright accent color
+  success: #06D7A0,      // Green - success/positive actions
+  info: #108AB1,         // Blue - information/links
+  dark: #073A4B,         // Dark blue - text and dark elements
+  text: #073A4B,         // Dark blue for text
   white: #ffffff,        // White
-  
-  // Legacy colors (keeping for compatibility)
-  highlight: #80EE98,    // Same as primary
-  complementary: #46DFB1, // Same as secondary
-  tertiary: #09D1C7,     // Same as accent
-  darkAccent: #0C6478,   // Same as dark
-  
-  // Text colors
-  text-colors: (
-    primary: #213A58,    // Dark blue for main text
-    secondary: #15919B,  // Dark teal for secondary text
-    light: #ffffff,      // White for light backgrounds
-    muted: #6b7280       // Gray for muted text
-  ),
-  
-  // Background colors
-  bg: (
-    primary: #ffffff,    // White background
-    secondary: #f9fafb,  // Light gray background
-    accent: #80EE98,     // Light green background
-    dark: #0C6478        // Dark background
-  ),
-  
-  // Gray scale (keeping for utility classes)
-  gray: (
-    50: #f9fafb,
-    100: #f3f4f6,
-    200: #e5e7eb,
-    300: #d1d5db,
-    400: #9ca3af,
-    500: #6b7280,
-    600: #4b5563,
-    700: #374151,
-    800: #1f2937,
-    900: #111827
-  ),
-  
-  // Indigo scale (keeping for utility classes)
-  indigo: (
-    50: #eef2ff,
-    100: #e0e7ff,
-    200: #c7d2fe,
-    300: #a5b4fc,
-    400: #818cf8,
-    500: #6366f1,
-    600: #4f46e5,
-    700: #4338ca,
-    800: #3730a3,
-    900: #312e81
-  ),
-  
-  // Red scale (keeping for utility classes)
-  red: (
-    500: #ef4444,
-    600: #dc2626
-  ),
-  
-  // Green scale (keeping for utility classes)
-  green: (
-    500: #10b981,
-    600: #059669
-  ),
-  
-  // Blue scale (keeping for utility classes)
-  blue: (
-    500: #3b82f6,
-    600: #2563eb
-  ),
-  
-  // Purple scale (keeping for utility classes)
-  purple: (
-    500: #8b5cf6,
-    600: #7c3aed
-  ),
-  
-  // Yellow scale (keeping for utility classes)
-  yellow: (
-    50: #fefce8,
-    200: #fef08a
-  )
+  background: #ffffff,   // Background color
 );
 
 // Typography Variables
@@ -211,49 +133,27 @@ $z-index: (
   50: 50
 );
 
-// Light Theme
-$light-theme: (
-  primary: #80EE98,
-  secondary: #46DFB1,
-  accent: #09D1C7,
-  success: #80EE98,
-  info: #15919B,
-  dark: #0C6478,
-  white: #ffffff,
-  text: #213A58,
-  background: #fff
-);
-
-// Dark Theme
-$dark-theme: (
-  primary: #80EE98,
-  secondary: #46DFB1,
-  accent: #09D1C7,
-  success: #80EE98,
-  info: #15919B,
-  dark: #fff,
-  white: #0C6478,
-  text: #fff,
-  background: #0C6478
-);
-
-// Mixin để apply theme
-@mixin theme-vars($theme) {
-  --color-primary: map-get($theme, primary);
-  --color-secondary: map-get($theme, secondary);
-  --color-accent: map-get($theme, accent);
-  --color-success: map-get($theme, success);
-  --color-info: map-get($theme, info);
-  --color-dark: map-get($theme, dark);
-  --color-white: map-get($theme, white);
-  --color-text: map-get($theme, text);
-  --color-background: map-get($theme, background);
-}
-
+// CSS Variables - Direct and Simple
 :root {
-  @include theme-vars($light-theme);
+  --color-primary: #F04770;
+  --color-secondary: #F78C6A;
+  --color-accent: #FFD167;
+  --color-success: #06D7A0;
+  --color-info: #108AB1;
+  --color-dark: #073A4B;
+  --color-white: #ffffff;
+  --color-text: #073A4B;
+  --color-background: #ffffff;
 }
 
 .dark {
-  @include theme-vars($dark-theme);
-} 
+  --color-primary: #F04770;
+  --color-secondary: #F78C6A;
+  --color-accent: #FFD167;
+  --color-success: #06D7A0;
+  --color-info: #108AB1;
+  --color-dark: #ffffff;
+  --color-white: #073A4B;
+  --color-text: #ffffff;
+  --color-background: #073A4B;
+}
